@@ -1,3 +1,5 @@
+<p align="center"><strong>简体中文</strong> · <a href="README.en.md">English</a></p>
+
 <h1 align="center">PDD CS Gateway</h1>
 
 <p align="center">拼多多客服消息处理网关：自动回复、人工接管、飞书通知与 OpenClaw AI 集成</p>
